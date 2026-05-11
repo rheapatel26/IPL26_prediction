@@ -1,0 +1,137 @@
+match_id,
+batting_team,
+bowling_team,
+toss_winner,
+toss_decision,
+venue,
+match_won_by
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ipl_2026_form = {
+    "Mumbai Indians":              {"win_rate": win_rate.get("Mumbai Indians", 0.5),        "recent_form": 0.6},
+    "Chennai Super Kings":         {"win_rate": win_rate.get("Chennai Super Kings", 0.5),   "recent_form": 0.5},
+    "Royal Challengers Bengaluru": {"win_rate": win_rate.get("Royal Challengers Bengaluru", 0.5), "recent_form": 0.7},
+    "Kolkata Knight Riders":       {"win_rate": win_rate.get("Kolkata Knight Riders", 0.5), "recent_form": 0.6},
+    "Rajasthan Royals":            {"win_rate": win_rate.get("Rajasthan Royals", 0.5),      "recent_form": 0.5},
+    "Delhi Capitals":              {"win_rate": win_rate.get("Delhi Capitals", 0.5),        "recent_form": 0.4},
+    "Punjab Kings":                {"win_rate": win_rate.get("Punjab Kings", 0.5),          "recent_form": 0.5},
+    "Sunrisers Hyderabad":         {"win_rate": win_rate.get("Sunrisers Hyderabad", 0.5),   "recent_form": 0.6},
+    "Gujarat Titans":              {"win_rate": win_rate.get("Gujarat Titans", 0.5),        "recent_form": 0.5},
+    "Lucknow Super Giants":        {"win_rate": win_rate.get("Lucknow Super Giants", 0.5),  "recent_form": 0.4},
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ipl_2026_form = {
+    # recent_form = wins in last 5 matches / 5
+    # PBKS: W W W W N → 4 wins out of 5 = 0.80
+    "Punjab Kings":                {"win_rate": win_rate.get("Punjab Kings", 0.5),                "recent_form": 0.80},
+
+    # RCB: W L W W L → 3 wins = 0.60
+    "Royal Challengers Bengaluru": {"win_rate": win_rate.get("Royal Challengers Bengaluru", 0.5), "recent_form": 0.60},
+
+    # SRH: W W W W L → 4 wins = 0.80
+    "Sunrisers Hyderabad":         {"win_rate": win_rate.get("Sunrisers Hyderabad", 0.5),         "recent_form": 0.80},
+
+    # RR: L W L L W → 2 wins = 0.40
+    "Rajasthan Royals":            {"win_rate": win_rate.get("Rajasthan Royals", 0.5),            "recent_form": 0.40},
+
+    # GT: W L L W W → 3 wins = 0.60
+    "Gujarat Titans":              {"win_rate": win_rate.get("Gujarat Titans", 0.5),              "recent_form": 0.60},
+
+    # CSK: L W L W W → 3 wins = 0.60
+    "Chennai Super Kings":         {"win_rate": win_rate.get("Chennai Super Kings", 0.5),         "recent_form": 0.60},
+
+    # DC: L L W L L → 1 win = 0.20
+    "Delhi Capitals":              {"win_rate": win_rate.get("Delhi Capitals", 0.5),              "recent_form": 0.20},
+
+    # MI: L W L L L → 1 win = 0.20
+    "Mumbai Indians":              {"win_rate": win_rate.get("Mumbai Indians", 0.5),              "recent_form": 0.20},
+
+    # LSG: L L L L W → 1 win = 0.20
+    "Lucknow Super Giants":        {"win_rate": win_rate.get("Lucknow Super Giants", 0.5),        "recent_form": 0.20},
+
+    # KKR: W L L L N → 1 win = 0.20
+    "Kolkata Knight Riders":       {"win_rate": win_rate.get("Kolkata Knight Riders", 0.5),       "recent_form": 0.20},
+}
